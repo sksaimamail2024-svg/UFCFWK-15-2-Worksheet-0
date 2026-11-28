@@ -200,7 +200,9 @@ The original intermediate outputs are in `screenshots/troubleshooting/`.
 - Gaster, B. R. *Operating Systems: Pointers Part 1* and *Pointers Part 2*. UWE Bristol, lecture materials.
 - Gaster, B. R. *Markdown: An Introduction*. UWE Bristol, lecture material.
 
-ChatGPT was used during the development of this worksheet to generate terminal commands, provide source code and code modifications, explain programming concepts, assist with debugging, suggest test cases and draft technical documentation. The programs were compiled and executed on the UWE csctcloud server, and the screenshots record the actual execution results.
+ChatGPT was used as a learning and technical support tool throughout this worksheet. Its assistance included explaining C programming concepts, particularly pointers, arrays, memory addressing and functions, as well as providing code examples, debugging guidance and suggestions for resolving errors.
+
+The programs were compiled, executed and tested on the university's csctcloud environment. Screenshots were captured from actual program executions to demonstrate the implementation and testing results. AI assistance also supported the organization and formatting of the documentation.
 
 ## 13. Collaboration
 
