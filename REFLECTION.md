@@ -10,8 +10,11 @@ For Tic-Tac-Toe, I tested valid and invalid moves, occupied positions, victories
 
 ## My learning and areas for improvement
 
-- [In your own words, explain how dereferencing a pointer changes the original variable and what you observed in the array traversal exercise.]
-- [Describe one part of Tic-Tac-Toe that you can now explain independently, and one concept you still need to practise before Worksheet 1 or the viva.]
+The pointer exercises helped me understand how variables can be accessed and modified through their memory addresses. In the pointer increment exercise, ptr_to_n stored the address of n, and dereferencing it using (*ptr_to_n)++ increased the original value from 10 to 11. During the array traversal exercise, I observed that consecutive integer elements were stored four bytes apart. This demonstrated how pointer arithmetic allows array elements to be accessed without directly using array indexing.
+
+The Tic-Tac-Toe exercise demonstrated the benefits of separating a program into multiple source files and functions. The move validation function checks whether a selected position is within the valid range and whether it is already occupied before updating the board. Testing valid moves, invalid inputs, winning combinations and draws helped demonstrate the importance of considering different execution scenarios.
+
+One area I still need to improve is my ability to work independently with pointers and memory manipulation, particularly when passing arrays and void pointers to functions. I also need more practice identifying logical errors without relying on external assistance. Developing these skills will help me better understand low-level programming and prepare for the practical demonstration and viva.
 
 ## AI-assisted learning
 
