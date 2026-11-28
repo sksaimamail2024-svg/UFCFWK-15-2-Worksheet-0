@@ -190,7 +190,9 @@ The seven introductory programs were executed together and produced the expected
 
 The original intermediate outputs are in `screenshots/troubleshooting/`.
 
-Before submission, add a short personal reflection explaining what you learned from these errors, why the fixes work, and what you would test or improve next. Verify that you can explain and reproduce each implementation yourself.
+## 11.1 Personal Reflection
+
+[Read my personal reflection](REFLECTION.md)
 
 ## 12. References and assistance
 
@@ -198,4 +200,10 @@ Before submission, add a short personal reflection explaining what you learned f
 - Gaster, B. R. *Operating Systems: Pointers Part 1* and *Pointers Part 2*. UWE Bristol, lecture materials.
 - Gaster, B. R. *Markdown: An Introduction*. UWE Bristol, lecture material.
 
-ChatGPT was used for terminal commands, code examples and fixes, explanations, testing guidance and drafting this documentation. The screenshots record actual server executions. Review this disclosure and add any other sources or collaboration details that apply before submission, following the assessment brief and university guidance.
+ChatGPT was used during the development of this worksheet to generate terminal commands, provide source code and code modifications, explain programming concepts, assist with debugging, suggest test cases and draft technical documentation. The programs were compiled and executed on the UWE csctcloud server, and the screenshots record the actual execution results.
+
+## 13. Collaboration
+
+No collaboration with other students took place during
+the completion of this worksheet. AI assistance is
+disclosed in Section 12.
